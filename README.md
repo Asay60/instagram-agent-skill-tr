@@ -1,5 +1,7 @@
 # Instagram Agent TR — Codex ve Claude
 
+[İlk deneme (TR)](examples/README.md) | [Katkı rehberi](CONTRIBUTING.md)
+
 [English](README.en.md) · [Kaynak ve lisans](UPSTREAM.md)
 
 Instagram için **13 Türkçe/İngilizce içerik becerisi** ve **7 yerel Python aracı**. Reels senaryosu, açıklama, carousel, Story, profil değerlendirmesi ve içerik planı hazırlar.
