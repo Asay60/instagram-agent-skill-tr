@@ -1,5 +1,7 @@
 # Instagram Agent TR — Codex and Claude
 
+[First run](examples/README.md) | [Contributing](CONTRIBUTING.md)
+
 [Türkçe](README.md) · [Attribution](UPSTREAM.md)
 
 An MIT-licensed adaptation of [Jake Schincariol's instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill), maintained by ASAYTECH / Asay60. Thirteen bilingual workflows and seven local Python tools. Original copyright and license retained.
